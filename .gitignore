@@ -1,0 +1,29 @@
+# Local builds
+/stoke
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go tests, coverage and profiling
+*.test
+*.coverprofile
+*.prof
+/coverage.out
+/coverage.html
+/coverage/
+
+# Local Go workspace
+/go.work
+/go.work.sum
+
+# Local configuration and scratch files
+.env
+.env.*
+!.env.example
+.DS_Store
+/.scratch/
+/plan/
